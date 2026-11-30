@@ -1,353 +1,353 @@
 {
-  "scraped_at": "2026-11-24T22:14:38.075834+00:00",
-  "model_published": "2026-11-20",
+  "scraped_at": "2026-11-30T20:50:22.784444+00:00",
+  "model_published": "2026-11-27",
   "centres": [
     {
       "name": "Raheny",
-      "invite_week": "2026-11-30",
-      "weeks_wait": 2,
+      "invite_week": "2026-12-28",
+      "weeks_wait": 5,
       "queue_position": null
     },
     {
-      "name": "Kilkenny (Govt Buildings)",
-      "invite_week": "2027-01-04",
+      "name": "Kilrush",
+      "invite_week": "2027-01-11",
       "weeks_wait": 7,
       "queue_position": null
     },
     {
-      "name": "Sligo",
-      "invite_week": "2027-01-11",
+      "name": "Kilkenny (Govt Buildings)",
+      "invite_week": "2027-01-18",
       "weeks_wait": 8,
       "queue_position": null
     },
     {
       "name": "Tipperary",
-      "invite_week": "2027-01-11",
+      "invite_week": "2027-01-18",
       "weeks_wait": 8,
-      "queue_position": null
-    },
-    {
-      "name": "Galway (Carnmore)",
-      "invite_week": "2027-01-18",
-      "weeks_wait": 9,
-      "queue_position": null
-    },
-    {
-      "name": "Kilrush",
-      "invite_week": "2027-01-18",
-      "weeks_wait": 9,
-      "queue_position": null
-    },
-    {
-      "name": "Athlone",
-      "invite_week": "2027-01-25",
-      "weeks_wait": 10,
-      "queue_position": null
-    },
-    {
-      "name": "Buncrana",
-      "invite_week": "2027-01-25",
-      "weeks_wait": 10,
-      "queue_position": null
-    },
-    {
-      "name": "Cavan",
-      "invite_week": "2027-01-25",
-      "weeks_wait": 10,
-      "queue_position": null
-    },
-    {
-      "name": "Donegal",
-      "invite_week": "2027-01-25",
-      "weeks_wait": 10,
       "queue_position": null
     },
     {
       "name": "Galway - Clybaun Hotel",
       "invite_week": "2027-01-25",
-      "weeks_wait": 10,
+      "weeks_wait": 9,
       "queue_position": null
     },
     {
-      "name": "Naas",
+      "name": "Galway (Carnmore)",
       "invite_week": "2027-01-25",
-      "weeks_wait": 10,
+      "weeks_wait": 9,
       "queue_position": null
     },
     {
       "name": "Nenagh",
       "invite_week": "2027-01-25",
-      "weeks_wait": 10,
+      "weeks_wait": 9,
       "queue_position": null
     },
     {
       "name": "Roscommon",
       "invite_week": "2027-01-25",
-      "weeks_wait": 10,
+      "weeks_wait": 9,
       "queue_position": null
     },
     {
-      "name": "Skibbereen",
+      "name": "Sligo",
       "invite_week": "2027-01-25",
-      "weeks_wait": 10,
+      "weeks_wait": 9,
       "queue_position": null
     },
     {
-      "name": "Thurles",
-      "invite_week": "2027-01-25",
-      "weeks_wait": 10,
-      "queue_position": null
-    },
-    {
-      "name": "Tullamore",
-      "invite_week": "2027-01-25",
-      "weeks_wait": 10,
-      "queue_position": null
-    },
-    {
-      "name": "Ballina",
+      "name": "Cavan",
       "invite_week": "2027-02-01",
-      "weeks_wait": 11,
+      "weeks_wait": 10,
       "queue_position": null
     },
     {
-      "name": "Castlebar",
+      "name": "Donegal",
       "invite_week": "2027-02-01",
-      "weeks_wait": 11,
+      "weeks_wait": 10,
       "queue_position": null
     },
     {
       "name": "Dundalk",
       "invite_week": "2027-02-01",
-      "weeks_wait": 11,
+      "weeks_wait": 10,
       "queue_position": null
     },
     {
-      "name": "Mallow (Cork Racecourse Mallow)",
+      "name": "Naas",
       "invite_week": "2027-02-01",
-      "weeks_wait": 11,
-      "queue_position": null
-    },
-    {
-      "name": "Mitchelstown",
-      "invite_week": "2027-02-01",
-      "weeks_wait": 11,
-      "queue_position": null
-    },
-    {
-      "name": "Mulhuddart Maple House",
-      "invite_week": "2027-02-01",
-      "weeks_wait": 11,
+      "weeks_wait": 10,
       "queue_position": null
     },
     {
       "name": "Navan",
       "invite_week": "2027-02-01",
-      "weeks_wait": 11,
+      "weeks_wait": 10,
       "queue_position": null
     },
     {
-      "name": "Newcastle West",
+      "name": "Skibbereen",
       "invite_week": "2027-02-01",
-      "weeks_wait": 11,
+      "weeks_wait": 10,
       "queue_position": null
     },
     {
-      "name": "Tuam",
+      "name": "Thurles",
       "invite_week": "2027-02-01",
-      "weeks_wait": 11,
+      "weeks_wait": 10,
       "queue_position": null
     },
     {
-      "name": "Cork (Wilton)",
+      "name": "Tullamore",
+      "invite_week": "2027-02-01",
+      "weeks_wait": 10,
+      "queue_position": null
+    },
+    {
+      "name": "Athlone",
       "invite_week": "2027-02-08",
-      "weeks_wait": 12,
+      "weeks_wait": 11,
+      "queue_position": null
+    },
+    {
+      "name": "Ballina",
+      "invite_week": "2027-02-08",
+      "weeks_wait": 11,
+      "queue_position": null
+    },
+    {
+      "name": "Castlebar",
+      "invite_week": "2027-02-08",
+      "weeks_wait": 11,
       "queue_position": null
     },
     {
       "name": "Drogheda - Southgate",
       "invite_week": "2027-02-08",
-      "weeks_wait": 12,
+      "weeks_wait": 11,
       "queue_position": null
     },
     {
-      "name": "Ennis",
+      "name": "Mallow (Cork Racecourse Mallow)",
       "invite_week": "2027-02-08",
+      "weeks_wait": 11,
+      "queue_position": null
+    },
+    {
+      "name": "Mitchelstown",
+      "invite_week": "2027-02-08",
+      "weeks_wait": 11,
+      "queue_position": null
+    },
+    {
+      "name": "Mulhuddart Maple House",
+      "invite_week": "2027-02-08",
+      "weeks_wait": 11,
+      "queue_position": null
+    },
+    {
+      "name": "Newcastle West",
+      "invite_week": "2027-02-08",
+      "weeks_wait": 11,
+      "queue_position": null
+    },
+    {
+      "name": "Tuam",
+      "invite_week": "2027-02-08",
+      "weeks_wait": 11,
+      "queue_position": null
+    },
+    {
+      "name": "Buncrana",
+      "invite_week": "2027-02-15",
       "weeks_wait": 12,
       "queue_position": null
     },
     {
-      "name": "Clifden",
+      "name": "Clonmel",
       "invite_week": "2027-02-15",
-      "weeks_wait": 13,
+      "weeks_wait": 12,
       "queue_position": null
     },
     {
-      "name": "Dungarvan",
+      "name": "Cork (Wilton)",
       "invite_week": "2027-02-15",
-      "weeks_wait": 13,
+      "weeks_wait": 12,
       "queue_position": null
     },
     {
-      "name": "Killester",
+      "name": "Kilkenny (O'Loughlin Gaels)",
       "invite_week": "2027-02-15",
-      "weeks_wait": 13,
-      "queue_position": null
-    },
-    {
-      "name": "Limerick - Castlemungret",
-      "invite_week": "2027-02-15",
-      "weeks_wait": 13,
-      "queue_position": null
-    },
-    {
-      "name": "Portlaoise - Maldron Hotel",
-      "invite_week": "2027-02-15",
-      "weeks_wait": 13,
-      "queue_position": null
-    },
-    {
-      "name": "Tralee",
-      "invite_week": "2027-02-15",
-      "weeks_wait": 13,
+      "weeks_wait": 12,
       "queue_position": null
     },
     {
       "name": "Wicklow",
       "invite_week": "2027-02-15",
-      "weeks_wait": 13,
-      "queue_position": null
-    },
-    {
-      "name": "Birr",
-      "invite_week": "2027-02-22",
-      "weeks_wait": 14,
+      "weeks_wait": 12,
       "queue_position": null
     },
     {
       "name": "Carlow",
       "invite_week": "2027-02-22",
-      "weeks_wait": 14,
+      "weeks_wait": 13,
       "queue_position": null
     },
     {
-      "name": "Clonmel",
+      "name": "Dungarvan",
       "invite_week": "2027-02-22",
-      "weeks_wait": 14,
+      "weeks_wait": 13,
       "queue_position": null
     },
     {
-      "name": "Kilkenny (O'Loughlin Gaels)",
+      "name": "Ennis",
       "invite_week": "2027-02-22",
-      "weeks_wait": 14,
+      "weeks_wait": 13,
       "queue_position": null
     },
     {
       "name": "Killarney",
       "invite_week": "2027-02-22",
-      "weeks_wait": 14,
+      "weeks_wait": 13,
       "queue_position": null
     },
     {
-      "name": "Leixlip - Springfield Hotel",
+      "name": "Limerick - Castlemungret",
       "invite_week": "2027-02-22",
-      "weeks_wait": 14,
+      "weeks_wait": 13,
       "queue_position": null
     },
     {
-      "name": "Letterkenny",
+      "name": "Monaghan",
       "invite_week": "2027-02-22",
-      "weeks_wait": 14,
-      "queue_position": null
-    },
-    {
-      "name": "Limerick - Woodview",
-      "invite_week": "2027-02-22",
-      "weeks_wait": 14,
-      "queue_position": null
-    },
-    {
-      "name": "Loughrea",
-      "invite_week": "2027-02-22",
-      "weeks_wait": 14,
+      "weeks_wait": 13,
       "queue_position": null
     },
     {
       "name": "Mullingar",
       "invite_week": "2027-02-22",
+      "weeks_wait": 13,
+      "queue_position": null
+    },
+    {
+      "name": "Tralee",
+      "invite_week": "2027-02-22",
+      "weeks_wait": 13,
+      "queue_position": null
+    },
+    {
+      "name": "Birr",
+      "invite_week": "2027-03-01",
+      "weeks_wait": 14,
+      "queue_position": null
+    },
+    {
+      "name": "Killester",
+      "invite_week": "2027-03-01",
+      "weeks_wait": 14,
+      "queue_position": null
+    },
+    {
+      "name": "Leixlip - Springfield Hotel",
+      "invite_week": "2027-03-01",
+      "weeks_wait": 14,
+      "queue_position": null
+    },
+    {
+      "name": "Portlaoise - Maldron Hotel",
+      "invite_week": "2027-03-01",
       "weeks_wait": 14,
       "queue_position": null
     },
     {
       "name": "Shannon",
-      "invite_week": "2027-02-22",
+      "invite_week": "2027-03-01",
       "weeks_wait": 14,
       "queue_position": null
     },
     {
       "name": "Carlow Talbot Hotel",
-      "invite_week": "2027-03-01",
+      "invite_week": "2027-03-08",
       "weeks_wait": 15,
       "queue_position": null
     },
     {
       "name": "Carrick On Shannon",
-      "invite_week": "2027-03-01",
+      "invite_week": "2027-03-08",
       "weeks_wait": 15,
       "queue_position": null
     },
     {
-      "name": "Finglas",
-      "invite_week": "2027-03-01",
+      "name": "Letterkenny",
+      "invite_week": "2027-03-08",
+      "weeks_wait": 15,
+      "queue_position": null
+    },
+    {
+      "name": "Limerick - Woodview",
+      "invite_week": "2027-03-08",
       "weeks_wait": 15,
       "queue_position": null
     },
     {
       "name": "Longford",
-      "invite_week": "2027-03-01",
+      "invite_week": "2027-03-08",
       "weeks_wait": 15,
       "queue_position": null
     },
     {
-      "name": "Monaghan",
-      "invite_week": "2027-03-01",
+      "name": "Loughrea",
+      "invite_week": "2027-03-08",
       "weeks_wait": 15,
       "queue_position": null
     },
     {
       "name": "Waterford",
-      "invite_week": "2027-03-01",
+      "invite_week": "2027-03-08",
       "weeks_wait": 15,
       "queue_position": null
     },
     {
       "name": "Wexford",
       "invite_week": "2027-03-08",
+      "weeks_wait": 15,
+      "queue_position": null
+    },
+    {
+      "name": "Finglas",
+      "invite_week": "2027-03-15",
       "weeks_wait": 16,
       "queue_position": null
     },
     {
       "name": "Gorey",
-      "invite_week": "2027-03-15",
+      "invite_week": "2027-03-22",
       "weeks_wait": 17,
       "queue_position": null
     },
     {
       "name": "Mulhuddart",
-      "invite_week": "2027-03-15",
+      "invite_week": "2027-03-22",
       "weeks_wait": 17,
       "queue_position": null
     },
     {
+      "name": "Clifden",
+      "invite_week": "2027-03-29",
+      "weeks_wait": 18,
+      "queue_position": null
+    },
+    {
       "name": "Dun Laoghaire / Deansgrange",
-      "invite_week": "2027-04-12",
+      "invite_week": "2027-04-19",
       "weeks_wait": 21,
       "queue_position": null
     },
     {
       "name": "Tallaght",
-      "invite_week": "2027-04-19",
-      "weeks_wait": 22,
+      "invite_week": "2027-05-03",
+      "weeks_wait": 23,
       "queue_position": null
     }
   ]
