@@ -110,7 +110,9 @@ def scrape():
         except (URLError, TimeoutError, ValueError, KeyError, TypeError) as e:
             print(f"  [{i:2d}/{len(centres)}] {name}: ERROR - {e}")
 
-    results.sort(key=lambda x: x["weeks_wait"])
+    results.sort(
+        key=lambda x: (x["weeks_wait"], x["invite_week"], x["name"].casefold())
+    )
 
     if not results:
         raise RuntimeError("No centres were scraped; data/latest.json was not updated")
